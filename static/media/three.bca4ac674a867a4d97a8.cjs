@@ -1,2 +1,0 @@
-/*! For license information please see three.bca4ac674a867a4d97a8.cjs.LICENSE.txt */
-process.emitWarning('`require("three")` is deprecated and will be removed.\nReplace `const THREE = require("three")` with `import * as THREE from "three"`.',{type:"DeprecationWarning",code:"THREE_CJS_DEPRECATED"}),module.exports=require("./three.module.js");

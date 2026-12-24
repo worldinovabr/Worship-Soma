@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.js": "/Worship-Soma/static/js/main.e83fc7d6.js",
-    "static/js/46.6f929e29.js": "/Worship-Soma/static/js/46.6f929e29.js",
+    "main.js": "/Worship-Soma/static/js/main.e7f480c5.js",
+    "static/js/794.137e16c3.js": "/Worship-Soma/static/js/794.137e16c3.js",
     "static/media/MaterialCommunityIcons.ttf": "/Worship-Soma/static/media/MaterialCommunityIcons.5d42b4e60858731e7b65.ttf",
     "static/media/MaterialIcons.ttf": "/Worship-Soma/static/media/MaterialIcons.120b4c7bbd155bd0a04d.ttf",
     "static/media/Feather.ttf": "/Worship-Soma/static/media/Feather.0f5d9cede2e831f3fc80.ttf",
@@ -11,13 +11,12 @@
     "index.html": "/Worship-Soma/index.html",
     "favicon-16.png": "/Worship-Soma/favicon-16.png",
     "manifest.json": "/Worship-Soma/manifest.json",
-    "static/media/three.cjs": "/Worship-Soma/static/media/three.bca4ac674a867a4d97a8.cjs",
     "serve.json": "/Worship-Soma/serve.json",
-    "main.e83fc7d6.js.map": "/Worship-Soma/static/js/main.e83fc7d6.js.map",
-    "46.6f929e29.js.map": "/Worship-Soma/static/js/46.6f929e29.js.map"
+    "main.e7f480c5.js.map": "/Worship-Soma/static/js/main.e7f480c5.js.map",
+    "794.137e16c3.js.map": "/Worship-Soma/static/js/794.137e16c3.js.map"
   },
   "entrypoints": [
-    "static/js/46.6f929e29.js",
-    "static/js/main.e83fc7d6.js"
+    "static/js/794.137e16c3.js",
+    "static/js/main.e7f480c5.js"
   ]
 }
